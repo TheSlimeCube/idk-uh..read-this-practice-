@@ -1,5 +1,5 @@
 # -Please read-this!!-
-Hey!! Im Muffin! I am a minor, I suffer from major anxiety. I might be very quiet, but I am very chatty if im comfortable around people i like. I don't know what else to put, but yes. ^^
+Hey!! Im Azul! I am a minor, I suffer from major anxiety. I might be very quiet, but I am very chatty if im comfortable around people i like. I don't know what else to put, but yes. ^^
 I am usually found by the docks in ponytown, usually also by the cookie run kingdom fandom too! but VERY VERY usually, im seen at the SPOOKYMONTH fandom area (its very quiet there).
 
 
